@@ -192,8 +192,10 @@ GameObject:
   - component: {fileID: 388340845354918559}
   - component: {fileID: 2367874961779227137}
   - component: {fileID: 1360595190584658334}
+  - component: {fileID: 8406323129625313934}
+  - component: {fileID: 573826988666193539}
   m_Layer: 0
-  m_Name: SM_Large_Shelf
+  m_Name: SM_Storage_Shelf
   m_TagString: Storage
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -278,6 +280,41 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.0531527, y: 2.6713226, z: 0.13588333}
   m_Center: {x: -0.5632555, y: 1.2897745, z: 2.26}
+--- !u!65 &8406323129625313934
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1568691180704557812}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.1448859, y: 2.683769, z: 1.6692991}
+  m_Center: {x: -0.09627569, y: 1.2925059, z: 3.0104804}
+--- !u!114 &573826988666193539
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1568691180704557812}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 44f748848437bf946b9ac98ec04dc8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  itemTag: StorageItem
+  maxCapacity: 6
 --- !u!1 &1915711412852143808
 GameObject:
   m_ObjectHideFlags: 0

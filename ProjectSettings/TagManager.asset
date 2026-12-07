@@ -5,6 +5,7 @@ TagManager:
   serializedVersion: 3
   tags:
   - Storage
+  - StorageItem
   layers:
   - Default
   - TransparentFX

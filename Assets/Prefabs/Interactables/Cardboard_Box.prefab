@@ -17,7 +17,7 @@ GameObject:
   - component: {fileID: 1693911165321119790}
   m_Layer: 0
   m_Name: Cardboard_Box
-  m_TagString: Untagged
+  m_TagString: StorageItem
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
