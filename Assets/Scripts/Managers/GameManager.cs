@@ -10,9 +10,9 @@ public class GameManager : Singleton<GameManager>
     {
         base.Awake();
 
-        countdownTimer = FindFirstObjectByType<CountdownTimer>();
-        storageContainer = FindFirstObjectByType<StorageContainer>();
-        buttonPressController = FindFirstObjectByType<PressController>();
+        countdownTimer = FindAnyObjectByType<CountdownTimer>();
+        storageContainer = FindAnyObjectByType<StorageContainer>();
+        buttonPressController = FindAnyObjectByType<PressController>();
 
         buttonPressController.OnPress1.AddListener(OnShipmentButtonPressed);
     }
