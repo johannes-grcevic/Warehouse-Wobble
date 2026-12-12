@@ -4696,5 +4696,5 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   itemTag: StorageItem
-  impactForce: {x: 0, y: 0, z: 30}
+  impactForce: {x: 0, y: 0, z: 20}
   mode: 1

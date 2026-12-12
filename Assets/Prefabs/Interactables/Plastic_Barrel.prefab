@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 7325319744475111925}
   - component: {fileID: 7841200804222350969}
   - component: {fileID: 3331895741311831520}
+  - component: {fileID: 1399519494975149312}
   - component: {fileID: -8781208853863627188}
   - component: {fileID: 8141466997858473278}
   m_Layer: 0
@@ -143,6 +144,18 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 2
+--- !u!114 &1399519494975149312
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3652161655848474131}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cbf8bc78b84512249a9cb75f513a8282, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StackableItem
 --- !u!114 &-8781208853863627188
 MonoBehaviour:
   m_ObjectHideFlags: 0

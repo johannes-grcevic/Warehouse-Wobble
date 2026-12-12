@@ -2,8 +2,9 @@ using ButtonPack;
 
 public class GameManager : Singleton<GameManager>
 {
+    public StorageContainer StorageContainer { get; private set; }
+
     private CountdownTimer countdownTimer;
-    private StorageContainer storageContainer;
     private PressController buttonPressController;
 
     protected override void Awake()
@@ -11,7 +12,7 @@ public class GameManager : Singleton<GameManager>
         base.Awake();
 
         countdownTimer = FindAnyObjectByType<CountdownTimer>();
-        storageContainer = FindAnyObjectByType<StorageContainer>();
+        StorageContainer = FindAnyObjectByType<StorageContainer>();
         buttonPressController = FindAnyObjectByType<PressController>();
 
         buttonPressController.OnPress1.AddListener(OnShipmentButtonPressed);
@@ -19,7 +20,7 @@ public class GameManager : Singleton<GameManager>
 
     private void OnShipmentButtonPressed()
     {
-        if (!storageContainer.IsFull()) return;
+        if (!StorageContainer.IsFull()) return;
 
         countdownTimer.StartCountdown();
         countdownTimer.GetTimer().OnStopped += OnStabilityCountdownEnd;
@@ -27,8 +28,8 @@ public class GameManager : Singleton<GameManager>
 
     private void OnStabilityCountdownEnd()
     {
-        if (!storageContainer.IsFull()) return;
+        if (!StorageContainer.IsFull()) return;
 
-        storageContainer.Empty();
+        StorageContainer.Empty();
     }
 }

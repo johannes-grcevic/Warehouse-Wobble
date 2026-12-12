@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 6852418661390551218}
   - component: {fileID: 722989677283041754}
   - component: {fileID: 5867478035829977617}
+  - component: {fileID: -5067295248646069219}
   - component: {fileID: -9068057563942787152}
   - component: {fileID: -9182218962478285572}
   m_Layer: 0
@@ -124,7 +125,7 @@ Rigidbody:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4782372491977335579}
   serializedVersion: 5
-  m_Mass: 10
+  m_Mass: 15
   m_LinearDamping: 1
   m_AngularDamping: 4
   m_CenterOfMass: {x: 0, y: 0, z: 0}
@@ -143,6 +144,18 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 2
+--- !u!114 &-5067295248646069219
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4782372491977335579}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cbf8bc78b84512249a9cb75f513a8282, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StackableItem
 --- !u!114 &-9068057563942787152
 MonoBehaviour:
   m_ObjectHideFlags: 0

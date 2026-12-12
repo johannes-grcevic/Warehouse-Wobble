@@ -12,11 +12,7 @@ public class StorageContainer : MonoBehaviour
     {
         if (other.CompareTag(itemTag))
         {
-            if (currentItems.Count < maxCapacity)
-            {
-                currentItems.Add(other.gameObject);
-            }
-            else
+            if (!AddItem(other.gameObject))
             {
                 Destroy(other.gameObject, 1f);
             }
@@ -27,8 +23,24 @@ public class StorageContainer : MonoBehaviour
     {
         if (other.CompareTag(itemTag))
         {
-            currentItems.Remove(other.gameObject);
+            RemoveItem(other.gameObject);
         }
+    }
+
+    public bool AddItem(GameObject go)
+    {
+        if (currentItems.Count < maxCapacity)
+        {
+            currentItems.Add(go);
+            return true;
+        }
+
+        return false;
+    }
+
+    public bool RemoveItem(GameObject go)
+    {
+        return go && currentItems.Remove(go);
     }
 
     public void Empty()
@@ -44,6 +56,4 @@ public class StorageContainer : MonoBehaviour
     public bool IsFull() => currentItems.Count >= maxCapacity;
 
     public int GetMaxCapacity() => maxCapacity;
-
-    public List<GameObject> GetItems() => currentItems;
 }
