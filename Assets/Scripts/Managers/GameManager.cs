@@ -1,4 +1,5 @@
 using ButtonPack;
+using UnityEngine.Events;
 
 public class GameManager : Singleton<GameManager>
 {
@@ -23,13 +24,16 @@ public class GameManager : Singleton<GameManager>
         if (!StorageContainer.IsFull()) return;
 
         countdownTimer.StartCountdown();
-        countdownTimer.GetTimer().OnStopped += OnStabilityCountdownEnd;
+        countdownTimer.GetTimer().OnStopped += OnShipmentSent;
     }
 
-    private void OnStabilityCountdownEnd()
+    private void OnShipmentSent()
     {
         if (!StorageContainer.IsFull()) return;
 
         StorageContainer.Empty();
+
+        // add cash for each successful shipment
+        CurrencyManager.Instance.AddCash(50);
     }
 }

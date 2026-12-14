@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class ParticleImpactHandler : MonoBehaviour
+public class ParticleImpactForce : MonoBehaviour
 {
     [SerializeField] private string itemTag;
     [SerializeField] private Vector3 impactForce = new();
