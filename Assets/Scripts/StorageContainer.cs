@@ -53,6 +53,8 @@ public class StorageContainer : MonoBehaviour
         currentItems.Clear();
     }
 
+    public List<GameObject> GetCurrentItems() => currentItems;
+
     public bool IsFull() => currentItems.Count >= maxCapacity;
 
     public int GetMaxCapacity() => maxCapacity;
