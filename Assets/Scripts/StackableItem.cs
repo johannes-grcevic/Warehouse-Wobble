@@ -3,6 +3,8 @@ using UnityEngine;
 [RequireComponent(typeof(Rigidbody))]
 public class StackableItem : MonoBehaviour
 {
+    [SerializeField] private AudioClip crushSound;
+    
     private Rigidbody itemRB;
     
     private void Awake()
@@ -30,5 +32,6 @@ public class StackableItem : MonoBehaviour
     private void OnDestroy()
     {
         GameManager.Instance.StorageContainer.RemoveItem(gameObject);
+        AudioSource.PlayClipAtPoint(crushSound, transform.position);
     }
 }

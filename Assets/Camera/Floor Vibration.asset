@@ -16,6 +16,6 @@ MonoBehaviour:
   strength: 2.4
   roughness: 3.05
   fadeIn: 1
-  fadeOut: 4
+  fadeOut: 6
   positionInfluence: {x: 0.06, y: 0, z: 0}
   rotationInfluence: {x: 0.69, y: 0, z: 0}

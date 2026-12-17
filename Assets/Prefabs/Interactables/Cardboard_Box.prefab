@@ -155,6 +155,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cbf8bc78b84512249a9cb75f513a8282, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  crushSound: {fileID: 8300000, guid: c40325518f271ef4bab0d9b3384c207f, type: 3}
 --- !u!114 &7662510261218378231
 MonoBehaviour:
   m_ObjectHideFlags: 0
