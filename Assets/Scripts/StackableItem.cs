@@ -24,6 +24,7 @@ public class StackableItem : MonoBehaviour
 
             if (collision.rigidbody.mass > itemRB.mass)
             {
+                StartCoroutine(AudioManager.Instance.PlayOneShotDelayed(crushSound, 0.9f));
                 Destroy(gameObject, 1f);
             }
         }
@@ -32,6 +33,5 @@ public class StackableItem : MonoBehaviour
     private void OnDestroy()
     {
         GameManager.Instance.StorageContainer.RemoveItem(gameObject);
-        AudioSource.PlayClipAtPoint(crushSound, transform.position);
     }
 }

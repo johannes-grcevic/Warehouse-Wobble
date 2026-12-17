@@ -1,11 +1,22 @@
 using TMPro;
 using UnityEngine;
 
+[RequireComponent(typeof(AudioSource))]
 public class CurrencyManager : Singleton<CurrencyManager>
 {
     [SerializeField] private TMP_Text currencyText;
+    [SerializeField] private AudioClip addCashSound;
+
+    private AudioSource audioSource;
     
     private int cashAmount = 0;
+
+    protected override void Awake()
+    {
+        base.Awake();
+
+        audioSource = GetComponent<AudioSource>();
+    }
 
     private void Start()
     {
@@ -24,6 +35,8 @@ public class CurrencyManager : Singleton<CurrencyManager>
         }
 
         OnCurrencyTextUpdated(cashAmount);
+
+        audioSource.PlayOneShot(addCashSound);
     }
 
     public void RemoveCash(int value)

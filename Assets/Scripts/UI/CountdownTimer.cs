@@ -6,6 +6,7 @@ public class CountdownTimer : MonoBehaviour
     [SerializeField] private string timerName;
     [SerializeField] private TMP_Text timerLabel;
     [SerializeField] private float duration = 3;
+    [SerializeField] private AudioClip countdownSound;
     
     private Timer countdownTimer;
 
@@ -17,6 +18,7 @@ public class CountdownTimer : MonoBehaviour
     public void StartCountdown()
     {
         countdownTimer.Start(this, duration);
+        AudioManager.Instance.GetSource().PlayOneShot(countdownSound);
     }
 
     public void StopCountdown()
