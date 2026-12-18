@@ -1,10 +1,9 @@
 using UnityEngine;
+using DestroyIt;
 
 [RequireComponent(typeof(Rigidbody))]
 public class StackableItem : MonoBehaviour
 {
-    [SerializeField] private AudioClip crushSound;
-    
     private Rigidbody itemRB;
     
     private void Awake()
@@ -22,10 +21,9 @@ public class StackableItem : MonoBehaviour
         {
             //Debug.Log(collision.gameObject.name + " is on top of " + gameObject.name + " with a mass of " + collision.rigidbody.mass);
 
-            if (collision.rigidbody.mass > itemRB.mass)
+            if (collision.rigidbody.mass > itemRB.mass && TryGetComponent(out Destructible dest))
             {
-                StartCoroutine(AudioManager.Instance.PlayOneShotDelayed(crushSound, 0.9f));
-                Destroy(gameObject, 1f);
+                dest.ApplyDamage(50f);
             }
         }
     }

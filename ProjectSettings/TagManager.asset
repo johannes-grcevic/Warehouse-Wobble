@@ -6,6 +6,7 @@ TagManager:
   tags:
   - Storage
   - StorageItem
+  - ClingPoint
   layers:
   - Default
   - TransparentFX
@@ -15,7 +16,7 @@ TagManager:
   - UI
   - 
   - 
-  - 
+  - DestroyItDebris
   - 
   - 
   - 
@@ -52,3 +53,4 @@ TagManager:
   - Light Layer 5
   - Light Layer 6
   - Light Layer 7
+  m_MigratedRenderPipelines: []
