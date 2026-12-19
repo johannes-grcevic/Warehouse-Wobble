@@ -17,7 +17,7 @@ GameObject:
   - component: {fileID: 7662510261218378231}
   - component: {fileID: 1693911165321119790}
   - component: {fileID: -3096374791354581626}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Cardboard_Box
   m_TagString: StorageItem
   m_Icon: {fileID: 0}

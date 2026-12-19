@@ -2973,10 +2973,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: VFX_Fan_Wind_Flow
       objectReference: {fileID: 0}
-    - target: {fileID: 1353158744734486624, guid: f1f4cfc8efae6c3458211344ab1649ce, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 4623260472289459294, guid: f1f4cfc8efae6c3458211344ab1649ce, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0

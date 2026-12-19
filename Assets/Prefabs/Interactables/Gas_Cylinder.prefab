@@ -16,7 +16,7 @@ GameObject:
   - component: {fileID: -5067295248646069219}
   - component: {fileID: -9068057563942787152}
   - component: {fileID: -9182218962478285572}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Gas_Cylinder
   m_TagString: StorageItem
   m_Icon: {fileID: 0}

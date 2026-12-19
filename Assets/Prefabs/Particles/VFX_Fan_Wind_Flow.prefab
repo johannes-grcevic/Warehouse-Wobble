@@ -2358,7 +2358,6 @@ GameObject:
   - component: {fileID: 222712319949091330}
   - component: {fileID: 2231465523074284090}
   - component: {fileID: 4444818802282083763}
-  - component: {fileID: 4792167884486716175}
   m_Layer: 0
   m_Name: Wind Trails
   m_TagString: Untagged
@@ -3991,9 +3990,9 @@ ParticleSystem:
     serializedVersion: 4
     type: 1
     collisionMode: 0
-    colliderForce: 0
+    colliderForce: 32
     multiplyColliderForceByParticleSize: 0
-    multiplyColliderForceByParticleSpeed: 0
+    multiplyColliderForceByParticleSpeed: 1
     multiplyColliderForceByCollisionAngle: 1
     m_Planes: []
     m_Dampen:
@@ -4070,11 +4069,11 @@ ParticleSystem:
     radiusScale: 1
     collidesWith:
       serializedVersion: 2
-      m_Bits: 4294967295
+      m_Bits: 64
     maxCollisionShapes: 256
     quality: 0
     voxelSize: 0.5
-    collisionMessages: 1
+    collisionMessages: 0
     collidesWithDynamic: 1
     interiorCollisions: 0
   TriggerModule:
@@ -4683,18 +4682,3 @@ ParticleSystemRenderer:
   m_MeshWeighting1: 1
   m_MeshWeighting2: 1
   m_MeshWeighting3: 1
---- !u!114 &4792167884486716175
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4394948378201701036}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3cd331ed4ef43c142a030199057f2d6c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
-  itemTag: StorageItem
-  impactForce: {x: 0, y: 0, z: 20}
-  mode: 1
