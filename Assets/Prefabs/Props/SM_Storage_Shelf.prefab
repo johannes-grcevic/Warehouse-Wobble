@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 1998020612639108209}
   m_Layer: 0
   m_Name: SM_Metal_Shelf_01
-  m_TagString: Untagged
+  m_TagString: Storage
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -102,7 +102,7 @@ GameObject:
   - component: {fileID: 6394632145360705318}
   - component: {fileID: 286381838606328315}
   m_Layer: 2
-  m_Name: Snap Collider
+  m_Name: Container Collider
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -156,8 +156,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1.166411, y: 5.1737604, z: 1.4009004}
-  m_Center: {x: -0.6467195, y: 2.5634909, z: 3.0097015}
+  m_Size: {x: 0.9700186, y: 5.1737604, z: 1.4009004}
+  m_Center: {x: -0.5485233, y: 2.5634909, z: 3.0097015}
 --- !u!1 &1146554403062140644
 GameObject:
   m_ObjectHideFlags: 0
@@ -257,9 +257,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3571585537144133015}
-  - component: {fileID: 2367874961779227137}
-  - component: {fileID: 1360595190584658334}
-  - component: {fileID: 8406323129625313934}
+  - component: {fileID: 2220402782086329750}
   m_Layer: 0
   m_Name: SM_Storage_Shelf
   m_TagString: Storage
@@ -284,7 +282,7 @@ Transform:
   - {fileID: 3150113408483416156}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!65 &2367874961779227137
+--- !u!65 &2220402782086329750
 BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -303,50 +301,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1.0531527, y: 2.6713226, z: 0.13588333}
-  m_Center: {x: -0.5632555, y: 1.2897745, z: 3.7610116}
---- !u!65 &1360595190584658334
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1568691180704557812}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 1.0531527, y: 2.6713226, z: 0.13588333}
-  m_Center: {x: -0.5632555, y: 1.2897745, z: 2.26}
---- !u!65 &8406323129625313934
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1568691180704557812}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 0.024844145, y: 2.683769, z: 1.6692991}
-  m_Center: {x: -0.036254812, y: 1.2925059, z: 3.0104804}
+  m_Size: {x: 0.0055078566, y: 4.605427, z: 1.6496058}
+  m_Center: {x: -0.0980631, y: 2.2927094, z: 2.9987612}
 --- !u!1 &1915711412852143808
 GameObject:
   m_ObjectHideFlags: 0
@@ -360,7 +316,7 @@ GameObject:
   - component: {fileID: 114002938180474645}
   m_Layer: 0
   m_Name: SM_Metal_Shelf_01 (1)
-  m_TagString: Untagged
+  m_TagString: Storage
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
