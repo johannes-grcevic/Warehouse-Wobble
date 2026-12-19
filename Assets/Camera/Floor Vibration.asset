@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MilkShake.ShakePreset
   shakeType: 0
   strength: 2.4
-  roughness: 3.05
+  roughness: 1.72
   fadeIn: 1
   fadeOut: 6
-  positionInfluence: {x: 0.06, y: 0, z: 0}
-  rotationInfluence: {x: 0.69, y: 0, z: 0}
+  positionInfluence: {x: 0, y: 0.06, z: 0.05}
+  rotationInfluence: {x: 0, y: 0.06, z: 0.05}

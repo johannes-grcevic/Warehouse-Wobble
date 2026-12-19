@@ -2795,7 +2795,7 @@ MonoBehaviour:
   shakePreset: {fileID: 11400000, guid: d4f948a82fde3774c9abeec0a24a680a, type: 2}
   shakeFrequencyRange: {x: 30, y: 60}
   shakeForce: 200
-  shakeForceMode: 2
+  shakeForceMode: 1
   shakeSound: {fileID: 8300000, guid: bbbdcc7a1e201d548b41e72f6c67cd32, type: 3}
 --- !u!82 &2022060009
 AudioSource:
@@ -2972,6 +2972,10 @@ PrefabInstance:
     - target: {fileID: 1353158744734486624, guid: f1f4cfc8efae6c3458211344ab1649ce, type: 3}
       propertyPath: m_Name
       value: VFX_Fan_Wind_Flow
+      objectReference: {fileID: 0}
+    - target: {fileID: 1353158744734486624, guid: f1f4cfc8efae6c3458211344ab1649ce, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4623260472289459294, guid: f1f4cfc8efae6c3458211344ab1649ce, type: 3}
       propertyPath: m_LocalPosition.x
