@@ -1,8 +1,13 @@
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Events;
 
 public class StorageContainer : MonoBehaviour
 {
+    public UnityAction OnItemAdded;
+
+    public UnityAction OnItemRemoved;
+    
     [SerializeField] private string itemTag;
     [SerializeField] private int maxCapacity = 5;
 
@@ -15,6 +20,7 @@ public class StorageContainer : MonoBehaviour
             if (!AddItem(other.gameObject))
             {
                 Destroy(other.gameObject, 1f);
+                return;
             }
         }
     }
@@ -32,6 +38,7 @@ public class StorageContainer : MonoBehaviour
         if (currentItems.Count < maxCapacity)
         {
             currentItems.Add(go);
+            OnItemAdded.Invoke();
             return true;
         }
 
@@ -40,7 +47,13 @@ public class StorageContainer : MonoBehaviour
 
     public bool RemoveItem(GameObject go)
     {
-        return go && currentItems.Remove(go);
+        if (go && currentItems.Remove(go))
+        {
+            OnItemRemoved.Invoke();
+            return true;
+        }
+
+        return false;
     }
 
     public void Empty()

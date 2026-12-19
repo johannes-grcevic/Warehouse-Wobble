@@ -2422,7 +2422,7 @@ PrefabInstance:
       addedObject: {fileID: 1764724024}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 2009830432071504386, guid: c48e2f9728d4ff1469dfaa0e0fa1530d, type: 3}
-      insertIndex: -1
+      insertIndex: 1
       addedObject: {fileID: 1757738641}
   m_SourcePrefab: {fileID: 100100000, guid: c48e2f9728d4ff1469dfaa0e0fa1530d, type: 3}
 --- !u!4 &1757738640 stripped
@@ -2734,7 +2734,7 @@ BoxCollider:
   m_Enabled: 1
   serializedVersion: 3
   m_Size: {x: 5.197169, y: 7.7129927, z: 1}
-  m_Center: {x: -2.389334, y: 3.3564968, z: -5.17}
+  m_Center: {x: -2.389334, y: 3.3564968, z: -3.56}
 --- !u!114 &1973129204
 MonoBehaviour:
   m_ObjectHideFlags: 0

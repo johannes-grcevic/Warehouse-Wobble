@@ -1,5 +1,4 @@
 using ButtonPack;
-using UnityEngine.Events;
 
 public class GameManager : Singleton<GameManager>
 {
@@ -7,6 +6,7 @@ public class GameManager : Singleton<GameManager>
 
     private CountdownTimer countdownTimer;
     private PressController buttonPressController;
+    private HandleClick buttonHandleClick;
 
     protected override void Awake()
     {
@@ -15,8 +15,29 @@ public class GameManager : Singleton<GameManager>
         countdownTimer = FindAnyObjectByType<CountdownTimer>();
         StorageContainer = FindAnyObjectByType<StorageContainer>();
         buttonPressController = FindAnyObjectByType<PressController>();
+        buttonHandleClick = FindAnyObjectByType<HandleClick>();
+
 
         buttonPressController.OnPress1.AddListener(OnShipmentButtonPressed);
+
+        StorageContainer.OnItemAdded += OnStorageContainerItemAdded;
+        StorageContainer.OnItemRemoved += OnStorageContainerItemRemoved;
+    }
+
+    private void OnStorageContainerItemAdded()
+    {
+        if (StorageContainer.IsFull())
+        {
+            buttonHandleClick.SetButtonColor("#32CD32");
+        }
+    }
+
+    private void OnStorageContainerItemRemoved()
+    {
+        if (!StorageContainer.IsFull())
+        {
+            buttonHandleClick.SetButtonColor("#FF0000");
+        }
     }
 
     private void OnShipmentButtonPressed()

@@ -40,6 +40,11 @@ public class DragAndDrop : MonoBehaviour
     {
         rb.Move(GetSnapPosition(snapTag, Vector3.right), Quaternion.identity);
         isDragging = false;
+
+        if (TryGetComponent(out ObjectMove move))
+        {
+            move.enabled = true;
+        }
     }
 
     private void OnCollisionEnter(Collision collision)

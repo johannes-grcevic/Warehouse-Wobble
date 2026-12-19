@@ -99,6 +99,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3150113408483416156}
+  - component: {fileID: 6394632145360705318}
   - component: {fileID: 286381838606328315}
   m_Layer: 2
   m_Name: Snap Collider
@@ -122,6 +123,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 3571585537144133015}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6394632145360705318
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 102881329584043741}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 44f748848437bf946b9ac98ec04dc8a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  itemTag: StorageItem
+  maxCapacity: 6
 --- !u!65 &286381838606328315
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -242,7 +257,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3571585537144133015}
-  - component: {fileID: 573826988666193539}
   - component: {fileID: 2367874961779227137}
   - component: {fileID: 1360595190584658334}
   - component: {fileID: 8406323129625313934}
@@ -270,20 +284,6 @@ Transform:
   - {fileID: 3150113408483416156}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &573826988666193539
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1568691180704557812}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 44f748848437bf946b9ac98ec04dc8a0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
-  itemTag: StorageItem
-  maxCapacity: 6
 --- !u!65 &2367874961779227137
 BoxCollider:
   m_ObjectHideFlags: 0
