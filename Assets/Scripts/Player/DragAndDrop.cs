@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEngine.InputSystem;
 
 [RequireComponent(typeof(Rigidbody))]
 public class DragAndDrop : MonoBehaviour
@@ -10,7 +9,7 @@ public class DragAndDrop : MonoBehaviour
 
     private Camera mainCam;
     private Rigidbody rb;
-    private Vector3 mouseFirstClickScreenPos;
+    private Vector3 firstClickScreenPos;
     private bool isDragging = false;
 
     private void Awake()
@@ -26,7 +25,7 @@ public class DragAndDrop : MonoBehaviour
             move.enabled = false;
         }
 
-        mouseFirstClickScreenPos = Input.mousePosition - mainCam.WorldToScreenPoint(transform.position);
+        firstClickScreenPos = Input.mousePosition - mainCam.WorldToScreenPoint(transform.position);
     }
 
     private void OnMouseDrag()
@@ -52,7 +51,7 @@ public class DragAndDrop : MonoBehaviour
 
     private Vector3 GetMouseWorldPosition()
     {
-        return mainCam.ScreenToWorldPoint(Input.mousePosition - mouseFirstClickScreenPos);
+        return mainCam.ScreenToWorldPoint(Input.mousePosition - firstClickScreenPos);
     }
 
     private bool IsFacing(string tag, Vector3 direction, out RaycastHit hitInfo)

@@ -156,6 +156,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cbf8bc78b84512249a9cb75f513a8282, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StackableItem
+  breakShakePreset: {fileID: 11400000, guid: 098ee90f46b966a4b8313c8a457f7b0f, type: 2}
 --- !u!114 &-9068057563942787152
 MonoBehaviour:
   m_ObjectHideFlags: 0
