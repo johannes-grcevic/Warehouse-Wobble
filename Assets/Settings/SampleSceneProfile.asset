@@ -21,7 +21,7 @@ MonoBehaviour:
     m_Value: 1
   intensity:
     m_OverrideState: 1
-    m_Value: 0.25
+    m_Value: 0.71
   scatter:
     m_OverrideState: 1
     m_Value: 0.5
@@ -149,70 +149,70 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.SurfaceCacheGIVolumeOverride
   active: 1
   enabled:
-    m_OverrideState: 0
+    m_OverrideState: 1
     m_Value: 1
   intensity:
     m_OverrideState: 0
     m_Value: 1
   lightTransportMultiBounce:
-    m_OverrideState: 0
+    m_OverrideState: 1
     m_Value: 1
   lightTransportBouncePatchAllocation:
     m_OverrideState: 0
     m_Value: 0
   lightTransportSampleCount:
-    m_OverrideState: 0
-    m_Value: 2
+    m_OverrideState: 1
+    m_Value: 4
   lightTransportRenderingLayerMask:
     m_OverrideState: 0
     m_Value:
       serializedVersion: 0
       m_Bits: 4294967295
   lightTransportDefragCount:
-    m_OverrideState: 0
-    m_Value: 4
+    m_OverrideState: 1
+    m_Value: 8
   lightTransportWarmupSampleMultiplier:
-    m_OverrideState: 0
-    m_Value: 2
-  lightTransportPunctualLightCandidateCount:
-    m_OverrideState: 0
+    m_OverrideState: 1
     m_Value: 4
+  lightTransportPunctualLightCandidateCount:
+    m_OverrideState: 1
+    m_Value: 8
   lightTransportRayTracingNormalBias:
     m_OverrideState: 0
     m_Value: 0
   patchFilteringTemporalSmoothing:
-    m_OverrideState: 0
-    m_Value: 0.8
+    m_OverrideState: 1
+    m_Value: 0.7
   patchFilteringSpatialEnabled:
-    m_OverrideState: 0
+    m_OverrideState: 1
     m_Value: 1
   patchFilteringSpatialSampleCount:
-    m_OverrideState: 0
-    m_Value: 4
+    m_OverrideState: 1
+    m_Value: 6
   patchFilteringSpatialRadius:
-    m_OverrideState: 0
+    m_OverrideState: 1
     m_Value: 1
   patchFilteringPostTemporalEnabled:
     m_OverrideState: 0
     m_Value: 1
   screenFilteringLookupSampleCount:
-    m_OverrideState: 0
-    m_Value: 4
+    m_OverrideState: 1
+    m_Value: 8
   screenFilteringDenoisingPassCount:
-    m_OverrideState: 0
-    m_Value: 2
+    m_OverrideState: 1
+    m_Value: 3
   volumeSize:
     m_OverrideState: 0
     m_Value: 128
   volumeResolution:
-    m_OverrideState: 0
-    m_Value: 32
+    m_OverrideState: 1
+    m_Value: 48
   volumeCascadeCount:
     m_OverrideState: 0
     m_Value: 4
   volumeDistanceFallback:
-    m_OverrideState: 0
-    m_Value: 0
+    m_OverrideState: 1
+    m_Value: 1
   volumePatchWarpingEnabled:
     m_OverrideState: 0
     m_Value: 1
