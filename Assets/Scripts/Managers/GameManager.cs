@@ -24,6 +24,12 @@ public class GameManager : Singleton<GameManager>
         StorageContainer.OnItemRemoved += OnStorageContainerItemRemoved;
     }
 
+    private void OnDestroy()
+    {
+        StorageContainer.OnItemAdded -= OnStorageContainerItemAdded;
+        StorageContainer.OnItemRemoved -= OnStorageContainerItemRemoved;
+    }
+
     private void OnStorageContainerItemAdded()
     {
         if (StorageContainer.IsFull())

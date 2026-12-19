@@ -5,7 +5,6 @@ using UnityEngine.Events;
 public class StorageContainer : MonoBehaviour
 {
     public UnityAction OnItemAdded;
-
     public UnityAction OnItemRemoved;
     
     [SerializeField] private string itemTag;
@@ -38,7 +37,7 @@ public class StorageContainer : MonoBehaviour
         if (currentItems.Count < maxCapacity)
         {
             currentItems.Add(go);
-            OnItemAdded.Invoke();
+            OnItemAdded?.Invoke();
             return true;
         }
 
@@ -49,7 +48,7 @@ public class StorageContainer : MonoBehaviour
     {
         if (go && currentItems.Remove(go))
         {
-            OnItemRemoved.Invoke();
+            OnItemRemoved?.Invoke();
             return true;
         }
 
