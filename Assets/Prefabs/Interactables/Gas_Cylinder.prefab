@@ -186,3 +186,4 @@ MonoBehaviour:
   snapTag: Storage
   snapXOffset: 1.1
   impactSound: {fileID: 8300000, guid: 5a6d323201732b54198bf15d72213d3b, type: 3}
+  dropImpactSound: {fileID: 8300000, guid: 1566ca24011dc814dbf29e64974c2355, type: 3}

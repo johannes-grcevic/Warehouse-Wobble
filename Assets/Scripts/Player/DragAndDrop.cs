@@ -6,6 +6,7 @@ public class DragAndDrop : MonoBehaviour
     [SerializeField] private string snapTag = "";
     [SerializeField] private float snapXOffset = 1.5f;
     [SerializeField] private AudioClip impactSound;
+    [SerializeField] private AudioClip dropImpactSound;
 
     private Camera mainCam;
     private Rigidbody rb;
@@ -46,6 +47,11 @@ public class DragAndDrop : MonoBehaviour
         if (isDragging && !collision.transform.CompareTag(snapTag))
         {
             AudioSource.PlayClipAtPoint(impactSound, transform.position);
+        }
+
+        if (!isDragging && collision.thisLinearVelocity.magnitude > 5f)
+        {
+            AudioSource.PlayClipAtPoint(dropImpactSound, transform.position);
         }
     }
 
