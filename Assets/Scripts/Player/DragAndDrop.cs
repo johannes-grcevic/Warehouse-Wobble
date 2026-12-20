@@ -16,6 +16,7 @@ public class DragAndDrop : MonoBehaviour
     private void Awake()
     {
         mainCam = Camera.main;
+
         rb = GetComponent<Rigidbody>();
     }
 
@@ -27,6 +28,8 @@ public class DragAndDrop : MonoBehaviour
         }
 
         firstClickScreenPos = Input.mousePosition - mainCam.WorldToScreenPoint(transform.position);
+
+        rb.useGravity = false;
     }
 
     private void OnMouseDrag()
@@ -38,8 +41,10 @@ public class DragAndDrop : MonoBehaviour
 
     private void OnMouseUp()
     {
-        rb.Move(GetSnapPosition(snapTag, Vector3.right), Quaternion.identity);
         isDragging = false;
+        rb.useGravity = true;
+        rb.linearVelocity = new Vector3(0f, -4f, 0f);
+        rb.WakeUp();
     }
 
     private void OnCollisionEnter(Collision collision)
